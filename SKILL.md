@@ -15,7 +15,7 @@ one the toolchain packages and verifies.
 ## Steps
 
 1. Copy this directory and rename the `name` field (lowercase-hyphen, <= 64 chars).
-2. Rewrite `description` — agents read it to decide when to load the skill, so
+2. Rewrite `description`; agents read it to decide when to load the skill, so
    say what it does and when, in under 1024 characters.
 3. Put executable steps in `scripts/`, keep prose in `references/`.
 4. Run `skillkit lint .` until it exits zero, then `skillkit pack .` and record
